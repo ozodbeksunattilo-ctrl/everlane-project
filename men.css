@@ -1,0 +1,225 @@
+@import url("https://fonts.googleapis.com/css2?family=Goudy+Bookletter+1911&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Istok+Web:ital,wght@0,400;0,700;1,400;1,700&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  box-sizing: border-box;
+  text-decoration: none;
+  color: inherit;
+  font-family: "Open Sans", sans-serif;
+}
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+header {
+  background-color: #000000;
+  padding: 10px;
+}
+.get {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  p {
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0.2px;
+    text-align: center;
+    color: white;
+  }
+  a {
+    color: #ffffff;
+  }
+  i {
+    color: white;
+  }
+}
+ol li a {
+  font-weight: 400;
+  font-style: Book;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.2px;
+  text-align: center;
+  color: #262626;
+}
+ol li:hover {
+  border-bottom: 2px solid black;
+}
+.user {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  border-bottom: 1px solid #dddbdc;
+  ol {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+}
+.icon {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  font-size: 20px;
+}
+
+.stories {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 20px;
+  a {
+    font-weight: 400;
+    font-style: Book;
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0.2px;
+    text-align: center;
+  }
+}
+.stories a:hover {
+  color: #d0021b;
+}
+.select {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.gift {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  width: 262px;
+  height: 262px;
+  padding-top: 12px;
+  padding-right: 16px;
+  padding-bottom: 12px;
+  padding-left: 16px;
+  gap: 16px;
+  transition: all 1s ease;
+}
+.gift:hover{
+  transform: scale(1.2);
+}
+
+
+
+.section-2 {
+    background-color: #FFFFFF;
+  margin-top: 60px;
+  border-bottom: 3px solid #DDDBDC
+
+  
+}
+
+.gift {
+  h2 {
+    font-family: Maison Neue;
+    font-weight: 600;
+    font-style: Demi;
+    font-size: 10px;
+    line-height: 16px;
+    letter-spacing: 0.6px;
+    color: #737373;
+  }
+  ol li a{
+    font-family: Maison Neue;
+font-weight: 400;
+font-style: Book;
+font-size: 14px;
+line-height: 16.8px;
+letter-spacing: 1.4px;
+color: #262626;
+  }
+}
+.edit {
+  background-image: url("images/ef24cf8636a869955542b4877828066fbfe370b8.png");
+  background-repeat: no-repeat;
+  width: 262px;
+  height: 262px;
+  background-position: center;
+  background-size: cover;
+}
+.giftable {
+  background-image: url("images/2deee9f42a3050b0020bf6d5ecfcade4ffeddafa.png");
+  background-repeat: no-repeat;
+  width: 262px;
+  height: 262px;
+  background-position: center;
+  background-size: cover;
+ 
+}
+.holiday {
+  display: flex;
+align-items: center;
+justify-content: center;
+  gap: 24px;
+  margin-bottom: 90px;
+}
+.giftable{
+  display: flex;
+  align-items: center;
+
+gap: 30px;
+
+  
+    h1{
+        color: #FFFFFF;
+        padding: 12px;
+        font-family: Maison Neue;
+font-weight: 600;
+font-style: Demi;
+font-size: 24px;
+line-height: 33.24px;
+letter-spacing: 0px;
+width: 194px;
+padding: 12px 12px 12px  ;
+margin-top: 150px;
+    }
+    i{
+
+        color: white;
+        font-size: 25px;
+margin-top: 185px;
+    }
+}
+.edit{
+      display: flex;
+  align-items: center;
+
+gap:30px ;
+
+  
+    h1{
+        color: #FFFFFF;
+        padding: 12px;
+        font-family: Maison Neue;
+font-weight: 600;
+font-style: Demi;
+font-size: 24px;
+line-height: 33.24px;
+letter-spacing: 0px;
+width: 194px;
+padding: 12px 12px 12px  ;
+margin-top: 150px;
+    }
+    i{
+
+        color: white;
+        font-size: 25px;
+margin-top: 185px;
+    }
+}
